@@ -66,6 +66,14 @@ class GenerateTest(unittest.TestCase):
         self.assertNotIn("application/rss+xml", html)
         self.assertFalse((self.docs / "rss.xml").exists())
 
+    def test_top_about_is_short(self):
+        config = json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text(encoding="utf-8"))
+        top, about = self.read("index.html"), self.read("about/index.html")
+        self.assertIn(config["about_short"], top)
+        for para in config["about"]:  # 全文は /about/ だけに出す
+            self.assertNotIn(para, top)
+            self.assertIn(para, about)
+
     def test_robots_and_cname(self):
         self.assertIn("User-agent: GPTBot\n", self.read("robots.txt"))
         self.assertEqual(self.read("CNAME"), "omosa.netaful.jp\n")
