@@ -88,7 +88,7 @@ class PriceTest(unittest.TestCase):
         it = item([part("", 86)], price=None)
         it["price"] = {"yen": 251, "kind": "incl_tax", "excl_tax_yen": 232}
         self.assertEqual(m.per100yen(it), 34.3)
-        self.assertEqual(m.price_text(it), "251円（税込。記事は税抜232円の表記）")
+        self.assertEqual(m.price_text(it), "251円")
 
 
 class RiceSeriesTest(unittest.TestCase):

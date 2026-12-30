@@ -120,7 +120,7 @@ def price_text(item: dict) -> str:
     return {
         "list": yen,
         "computed": f"{yen}（割引額から計算した通常価格）",
-        "incl_tax": f"{yen}（税込。記事は税抜{int(pr.get('excl_tax_yen') or 0):,}円の表記）",
+        "incl_tax": yen,
         "excl_tax": f"{yen}（税抜）",
         "paid": f"{yen}（クーポン等の支払額）",
     }.get(pr.get("kind"), yen)
