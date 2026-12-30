@@ -8694,11 +8694,11 @@
   "parts": [
    {
     "label": "おかず",
-    "net_g": null,
+    "net_g": 288,
     "container": "容器20g",
     "container_g": 20,
-    "gross": "容器込み",
-    "gross_g": 288
+    "gross": null,
+    "gross_g": null
    },
    {
     "label": "ご飯",
@@ -8722,7 +8722,8 @@
     "container": null,
     "container_g": null,
     "gross": null,
-    "gross_g": null
+    "gross_g": null,
+    "inner": true
    },
    {
     "label": "から揚げ2個",
@@ -8730,10 +8731,14 @@
     "container": null,
     "container_g": null,
     "gross": null,
-    "gross_g": null
+    "gross_g": null,
+    "inner": true
    }
   ],
-  "total": null,
+  "total": {
+   "g": 543,
+   "basis": "net"
+  },
   "image": "https://netaful.jp/wp-content/uploads/2025/10/karayama-toriten-001.jpg"
  },
  {
