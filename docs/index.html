@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>食べ物の重さポチ｜コンビニ・チェーン店のメニューは何グラム？実測の重さを記録</title>
+<meta name="description" content="コンビニやファストフード・牛丼チェーンのメニューの重さを、ネタフルのレビュー記事で実際に量った値（実測）でまとめた非公式サイト。重い順、100円あたりの重さ順、ジャンル別、同じ商品の再販比較で探せます。">
+<link rel="canonical" href="https://omosa.netaful.jp/">
+
+
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="食べ物の重さポチ｜コンビニ・チェーン店のメニューは何グラム？実測の重さを記録">
+<meta property="og:description" content="コンビニやファストフード・牛丼チェーンのメニューの重さを、ネタフルのレビュー記事で実際に量った値（実測）でまとめた非公式サイト。重い順、100円あたりの重さ順、ジャンル別、同じ商品の再販比較で探せます。">
+<meta property="og:url" content="https://omosa.netaful.jp/">
+<meta property="og:site_name" content="食べ物の重さポチ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://omosa.netaful.jp/assets/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root { --bg: #f8f7f5; --card: #ffffff; --text: #1f1d1b; --muted: #67625d; --accent: #8D5A2B; --line: #e6e1dc; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #161412; --card: #201d1a; --text: #ece8e4; --muted: #a39d97; --line: #3a3531; --accent: #E0B88F; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.6; }
+a { color: inherit; }
+header { padding: 24px 16px 12px; max-width: 980px; margin: 0 auto; }
+header h1 a, header .site-title a { text-decoration: none; font-size: 22px; display: inline-flex; align-items: center; gap: 8px; }
+header .site-title { font-size: 2em; font-weight: 700; }
+header p { color: var(--muted); font-size: 13px; margin-top: 4px; }
+nav.gnav { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+nav.gnav a { text-decoration: none; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--card); font-size: 13px; }
+nav.gnav a:hover { border-color: var(--accent); }
+nav.crumbs { font-size: 12px; color: var(--muted); margin-top: 8px; }
+nav.crumbs a { text-decoration: none; color: var(--accent); }
+.sites { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; align-items: baseline; }
+.sites .lbl { font-size: 12px; color: var(--muted); }
+.sites a { font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--card); text-decoration: none; }
+main { max-width: 980px; margin: 0 auto; padding: 8px 16px 48px; }
+h2, h1.pt { font-size: 18px; padding-left: 10px; border-left: 4px solid var(--accent); margin: 24px 0 12px; }
+.lead { color: var(--muted); font-size: 13px; margin: 4px 0 10px; }
+.grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.item { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px;
+  text-decoration: none; }
+.item:hover { border-color: var(--accent); }
+.item .t { font-size: 14px; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+  overflow: hidden; }
+.item .w { margin-top: 4px; font-size: 15px; font-weight: 700; color: var(--accent); }
+.item .meta { font-size: 11px; color: var(--muted); }
+.more { margin: 14px 0; font-size: 14px; }
+.more a { color: var(--accent); }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 12px; }
+.tabs a, .tabs span { padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--card);
+  font-size: 13px; text-decoration: none; }
+.tabs span { border-color: var(--accent); font-weight: 700; }
+.monthlist { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.monthlist a { text-decoration: none; padding: 8px 12px; background: var(--card); border: 1px solid var(--line);
+  border-radius: 8px; font-size: 13px; }
+.monthlist a:hover { border-color: var(--accent); }
+.monthlist .n { color: var(--muted); font-size: 12px; margin-left: 6px; }
+.tablewrap { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+table.list { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.list th, table.list td { border-bottom: 1px solid var(--line); text-align: left; padding: 7px 8px; vertical-align: top; }
+table.list th { color: var(--muted); font-weight: 500; white-space: nowrap; background: var(--bg); }
+table.list td.num, table.list td.d, table.list td.r { white-space: nowrap; }
+table.list td.num { text-align: right; }
+table.list td.w { font-weight: 700; }
+table.list a { color: var(--accent); text-decoration: none; }
+.detail { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-top: 12px; }
+.detail h1 { font-size: 20px; }
+.detail .photo { margin: 12px 0 4px; max-width: 560px; }
+.detail .photo img { display: block; width: 100%; height: auto; border-radius: 8px; background: var(--line); }
+.detail .photo figcaption { font-size: 11px; color: var(--muted); margin-top: 4px; }
+header .site-title img, header h1 img { width: 44px; height: 44px; }
+.detail .big { font-size: 30px; font-weight: 700; color: var(--accent); margin-top: 10px; }
+.detail .big small { font-size: 13px; color: var(--muted); font-weight: 400; margin-left: 6px; }
+.detail h2 { margin: 18px 0 6px; font-size: 15px; padding: 0; border: 0; }
+.detail table.facts { border-collapse: collapse; font-size: 13px; margin-top: 10px; max-width: 560px; width: 100%; }
+.detail table.facts th, .detail table.facts td { border-bottom: 1px solid var(--line); text-align: left; padding: 6px 4px; }
+.detail table.facts th { color: var(--muted); font-weight: 500; width: 38%; }
+.detail .note { font-size: 12px; color: var(--muted); margin-top: 8px; }
+.detail a { color: var(--accent); }
+.detail .tablewrap { border: 0; border-radius: 0; }
+.official { display: inline-block; margin-top: 12px; padding: 8px 16px; border-radius: 8px; border: 1px solid var(--accent);
+  text-decoration: none; font-size: 14px; }
+.series { margin-top: 18px; }
+.series h3 { font-size: 15px; margin-bottom: 6px; }
+.series h3 a { color: var(--accent); text-decoration: none; }
+.searchbox { margin: 12px 0; }
+.searchbox input { width: 100%; font-size: 15px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--card); color: var(--text); font-family: inherit; }
+#search-status { font-size: 12px; color: var(--muted); margin: 6px 0; }
+.about-body p { margin-top: 10px; font-size: 14px; }
+.about-body a { color: var(--accent); }
+.about { max-width: 980px; margin: 40px auto 0; padding: 20px 16px 0; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: 13px; line-height: 1.9; }
+.about h2 { font-size: 14px; border-left-width: 3px; margin-bottom: 8px; color: var(--text); }
+.about a { color: var(--accent); }
+.empty { color: var(--muted); font-size: 14px; padding: 12px 0; }
+footer { max-width: 980px; margin: 0 auto; padding: 16px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); }
+footer a { color: inherit; }
+/* 手動のAdSense広告枠。設定が空の間は何も出力しない(width:100%必須、未充填は畳む) */
+.ad-slot { width: 100%; max-width: 960px; margin: 16px auto; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px; text-align: center; }
+.ad-slot:has(ins[data-ad-status="unfilled"]) { display: none; }
+.grid > .ad-slot { max-width: none; margin: 0; }
+</style>
+
+</head>
+<body>
+<header>
+<h1><a href="/"><img src="/assets/logo.png" alt="" width="44" height="44">食べ物の重さポチ</a></h1>
+<p>コンビニおにぎりやチェーン店のメニューは何グラム？ネタフルで実際に量った重さを記録</p>
+<nav class="gnav"><a href="/">トップ</a><a href="/ranking/heavy/">重い順</a><a href="/ranking/yen/">100円あたり</a><a href="/genre/">ジャンル別</a><a href="/rice/">ライスの重さ</a><a href="/history/">再販比較</a><a href="/chain/">チェーン別</a><a href="/search/">検索</a><a href="/about/">このサイトについて</a></nav>
+</header>
+
+<main>
+<form class="searchbox" action="/search/" role="search"><input id="search-input" name="q" type="search" placeholder="商品名・チェーン名で検索（例: 牛丼 並盛、ファミチキ、ハンバーグ）"></form>
+<h2>ジャンル別に重さを比べる</h2><div class="monthlist"><a href="/genre/onigiri/">おにぎり<span class="n">33件</span></a>
+<a href="/genre/bento/">弁当<span class="n">27件</span></a>
+<a href="/genre/don/">丼もの<span class="n">74件</span></a>
+<a href="/genre/gyudon/">牛丼・牛めし<span class="n">27件</span></a>
+<a href="/genre/teishoku/">定食<span class="n">71件</span></a>
+<a href="/genre/curry/">カレー<span class="n">27件</span></a>
+<a href="/genre/men/">麺類<span class="n">55件</span></a>
+<a href="/genre/cupmen/">カップ麺<span class="n">5件</span></a>
+<a href="/genre/pan/">パン・サンド<span class="n">67件</span></a>
+<a href="/genre/burger/">ハンバーガー<span class="n">19件</span></a>
+<a href="/genre/hamburg/">ハンバーグ<span class="n">15件</span></a>
+<a href="/genre/katsu/">とんかつ・カツ<span class="n">36件</span></a>
+<a href="/genre/karaage/">からあげ・チキン<span class="n">21件</span></a>
+<a href="/genre/hotsnack/">ホットスナック<span class="n">14件</span></a>
+<a href="/genre/sweets/">スイーツ<span class="n">27件</span></a>
+<a href="/genre/soup/">汁物・鍋<span class="n">12件</span></a>
+<a href="/genre/sushi/">寿司・海鮮丼<span class="n">8件</span></a>
+<a href="/genre/souzai/">惣菜・その他<span class="n">6件</span></a></div>
+<p class="more"><a href="/rice/">定食のライスは何グラム？（並盛・大盛・特盛）</a> ｜ <a href="/history/">同じ商品の再販比較</a> ｜ <a href="/chain/">チェーン別</a></p>
+<h2>重い順 トップ10</h2><div class="tablewrap"><table class="list"><thead><tr><th>順位</th><th>チェーン</th><th>商品</th><th>サイズ</th><th>重さ（中身）</th><th>価格</th><th>100円あたり</th><th>記事の日付</th></tr></thead>
+<tbody>
+<tr><td class=r>1</td><td>セブン</td><td><a href="/items/204323/">中華蕎麦とみ田監修 デカ豚ラーメン アブラ増</a></td><td></td><td class="num w">1,087g</td><td class="num">734円</td><td class="num">148.1g</td><td class="d">2026-05-13</td></tr>
+<tr><td class=r>2</td><td>松屋</td><td><a href="/items/162071/">鶏豆腐キムチチゲ</a></td><td>ライス特盛</td><td class="num w">825g</td><td class="num">730円</td><td class="num">113.0g</td><td class="d">2024-11-05</td></tr>
+<tr><td class=r>3</td><td>吉野家</td><td><a href="/items/216366/">牛スンドゥブチゲ鍋膳</a></td><td>ご飯大盛</td><td class="num w">819g</td><td class="num">937円</td><td class="num">87.4g</td><td class="d">2026-11-28</td></tr>
+<tr><td class=r>4</td><td>松屋</td><td><a href="/items/185596/">西条てっぱんナポリタンハンバーグ</a></td><td>ライス特盛</td><td class="num w">814g</td><td class="num">1,080円</td><td class="num">75.4g</td><td class="d">2025-11-18</td></tr>
+<tr><td class=r>5</td><td>ローソン</td><td><a href="/items/178087/">盛りすぎ！ミートソース</a></td><td></td><td class="num w">784g</td><td class="num">646円</td><td class="num">121.4g</td><td class="d">2025-06-17</td></tr>
+<tr><td class=r>6</td><td>松屋</td><td><a href="/items/164454/">牛豆腐キムチチゲ</a></td><td>ライス特盛</td><td class="num w">771g</td><td class="num">750円</td><td class="num">102.8g</td><td class="d">2024-12-03</td></tr>
+<tr><td class=r>7</td><td>吉野家</td><td><a href="/items/212572/">牛すき鍋膳</a></td><td>ライス大盛</td><td class="num w">747g</td><td class="num">899円</td><td class="num">83.1g</td><td class="d">2026-11-12</td></tr>
+<tr><td class=r>8</td><td>すき家</td><td><a href="/items/184699/">牛・胡麻麻辣湯鍋定食</a></td><td>並盛</td><td class="num w">734g</td><td class="num">930円</td><td class="num">78.9g</td><td class="d">2025-10-29</td></tr>
+<tr><td class=r>9</td><td>ローソン</td><td><a href="/items/210119/">贅沢すぎ！肉づくし満腹濃厚豚ラーメン</a></td><td></td><td class="num w">733g</td><td class="num">797円</td><td class="num">92.0g</td><td class="d">2026-09-30</td></tr>
+<tr><td class=r>10</td><td>松屋</td><td><a href="/items/165325/">3種ソースのグラタンハンバーグ</a></td><td>ライス大盛</td><td class="num w">722g</td><td class="num">1,050円</td><td class="num">68.8g</td><td class="d">2024-12-24</td></tr>
+</tbody></table></div><p class="more"><a href="/ranking/heavy/">重い順をすべて見る</a></p>
+<h2>100円あたりの重さ トップ10</h2><div class="tablewrap"><table class="list"><thead><tr><th>順位</th><th>チェーン</th><th>商品</th><th>サイズ</th><th>重さ（中身）</th><th>価格</th><th>100円あたり</th><th>記事の日付</th></tr></thead>
+<tbody>
+<tr><td class=r>1</td><td>セブン</td><td><a href="/items/186281/">担々麺BIG</a></td><td></td><td class="num w">471g</td><td class="num">213円</td><td class="num">221.1g</td><td class="d">2025-12-01</td></tr>
+<tr><td class=r>2</td><td>セブン</td><td><a href="/items/185879/">関西風 肉うどん BIG</a></td><td></td><td class="num w">442g</td><td class="num">213円</td><td class="num">207.5g</td><td class="d">2025-11-23</td></tr>
+<tr><td class=r>3</td><td>エースコック</td><td><a href="/items/184984/">NOBROCK TV キーマカレー味ラーメン</a></td><td></td><td class="num w">571g</td><td class="num">322円（税込。記事は税抜298円の表記）</td><td class="num">177.3g</td><td class="d">2025-11-04</td></tr>
+<tr><td class=r>4</td><td>ローソン</td><td><a href="/items/183898/">麺大盛り 魚介香る油そば</a></td><td></td><td class="num w">306g</td><td class="num">198円</td><td class="num">154.5g</td><td class="d">2025-10-13</td></tr>
+<tr><td class=r>5</td><td>セブン</td><td><a href="/items/204323/">中華蕎麦とみ田監修 デカ豚ラーメン アブラ増</a></td><td></td><td class="num w">1,087g</td><td class="num">734円</td><td class="num">148.1g</td><td class="d">2026-05-13</td></tr>
+<tr><td class=r>6</td><td>ファミマ</td><td><a href="/items/180209/">30種類以上のスパイスが決め手のこだわりカレー（政府備蓄米）</a></td><td></td><td class="num w">388g</td><td class="num">295円</td><td class="num">131.5g</td><td class="d">2025-07-31</td></tr>
+<tr><td class=r>7</td><td>セブン</td><td><a href="/items/164145/">1.5倍塩むすび</a></td><td></td><td class="num w">180g</td><td class="num">138円</td><td class="num">130.4g</td><td class="d">2024-11-27</td></tr>
+<tr><td class=r>8</td><td>セブン</td><td><a href="/items/164145-2/">1.5倍わかめ御飯おむすび</a></td><td></td><td class="num w">186g</td><td class="num">149円</td><td class="num">124.8g</td><td class="d">2024-11-27</td></tr>
+<tr><td class=r>9</td><td>ローソン</td><td><a href="/items/178087/">盛りすぎ！ミートソース</a></td><td></td><td class="num w">784g</td><td class="num">646円</td><td class="num">121.4g</td><td class="d">2025-06-17</td></tr>
+<tr><td class=r>10</td><td>ローソン</td><td><a href="/items/214837/">盛りすぎ！1日分の野菜ちゃんぽん</a></td><td></td><td class="num w">709g</td><td class="num">599円</td><td class="num">118.4g</td><td class="d">2026-11-26</td></tr>
+</tbody></table></div><p class="more"><a href="/ranking/yen/">100円あたりの重さ順をすべて見る</a></p>
+<h2>新しく量った商品</h2><p class="lead">記事の新しい順。記録 396件。最終更新: 2026年12月30日</p>
+<div class="grid">
+<a class="item" href="/items/220895/">
+<div class="meta">松屋・記事 2026年12月29日</div>
+<div class="t">どっさり牛皿定食（ライス特盛）</div>
+<div class="w">642g<span class="meta">（部位の合計）・100円あたり53.9g</span></div></a>
+<a class="item" href="/items/220796/">
+<div class="meta">松屋・記事 2026年12月28日</div>
+<div class="t">100%ビーフハンバーグ定食（ライス特盛）</div>
+<div class="w">665g<span class="meta">（部位の合計）・100円あたり52.0g</span></div></a>
+<a class="item" href="/items/220727/">
+<div class="meta">セブン-イレブン・記事 2026年12月27日</div>
+<div class="t">7Pレーズン蒸しパン</div>
+<div class="w">189g<span class="meta">・100円あたり93.1g</span></div></a>
+<a class="item" href="/items/220675/">
+<div class="meta">松のや・記事 2026年12月26日</div>
+<div class="t">国産黒豚ロースかつ＆有頭大海老フライ1尾定食（ライス特盛）</div>
+<div class="w">565g<span class="meta">（部位の合計）・100円あたり35.5g</span></div></a>
+<a class="item" href="/items/220548/">
+<div class="meta">吉野家・記事 2026年12月25日</div>
+<div class="t">鰻ひつまぶし（大盛）</div>
+<div class="w">602g<span class="meta">・100円あたり50.8g</span></div></a>
+<a class="item" href="/items/220191/">
+<div class="meta">ファミリーマート・記事 2026年12月22日</div>
+<div class="t">大きな生コッペパン（フィッシュフライ）</div>
+<div class="w">156g<span class="meta">・100円あたり52.3g</span></div></a>
+<a class="item" href="/items/220088/">
+<div class="meta">すき家・記事 2026年12月21日</div>
+<div class="t">黒毛和牛 霜降り和牛丼（並盛）</div>
+<div class="w">303g<span class="meta">（部位の合計）・100円あたり23.7g</span></div></a>
+<a class="item" href="/items/220006/">
+<div class="meta">セブン-イレブン・記事 2026年12月20日</div>
+<div class="t">クリームまみれのカスタードシュー</div>
+<div class="w">203g<span class="meta">・100円あたり47.3g</span></div></a>
+<a class="item" href="/items/219345/">
+<div class="meta">かつや・記事 2026年12月16日</div>
+<div class="t">タレカツ丼弁当</div>
+<div class="w">557g<span class="meta">・100円あたり68.8g</span></div></a>
+<a class="item" href="/items/219268/">
+<div class="meta">セブン-イレブン・記事 2026年12月15日</div>
+<div class="t">CAFE BOX 骨付きチキンビリヤニ</div>
+<div class="w">344g<span class="meta">・100円あたり45.7g</span></div></a>
+<a class="item" href="/items/219153/">
+<div class="meta">松のや・記事 2026年12月14日</div>
+<div class="t">豚汁</div>
+<div class="w">338g<span class="meta">・100円あたり116.6g</span></div></a>
+<a class="item" href="/items/219042/">
+<div class="meta">ファミリーマート・記事 2026年12月12日</div>
+<div class="t">増量 ラーメン荘監修 ファミマの豚ラーメン</div>
+<div class="w">607g<span class="meta">・100円あたり87.0g</span></div></a>
+<a class="item" href="/items/217220/">
+<div class="meta">すき家・記事 2026年12月8日</div>
+<div class="t">おんたまビビンバ牛丼（並盛）</div>
+<div class="w">492g<span class="meta">・100円あたり59.3g</span></div></a>
+<a class="item" href="/items/217136/">
+<div class="meta">セブン-イレブン・記事 2026年12月7日</div>
+<div class="t">捕まっちゃった！ちいかわハチワレのトルティーヤ巻き巻き</div>
+<div class="w">120g<span class="meta">・100円あたり37.4g</span></div></a>
+<a class="item" href="/items/217007/">
+<div class="meta">セブン-イレブン・記事 2026年12月6日</div>
+<div class="t">ちいかわ 草むしり検定合格おめでとう！背徳ラーメン</div>
+<div class="w">367g<span class="meta">・100円あたり74.0g</span></div></a>
+<a class="item" href="/items/216746/">
+<div class="meta">マクドナルド・記事 2026年12月2日</div>
+<div class="t">グラコロ</div>
+<div class="w">170g<span class="meta">・100円あたり37.0g</span></div></a>
+<a class="item" href="/items/216633/">
+<div class="meta">かつや・記事 2026年12月1日</div>
+<div class="t">ねぎチャーシュービビンカツ丼</div>
+<div class="w">534g<span class="meta">・100円あたり71.7g</span></div></a>
+<a class="item" href="/items/216438/">
+<div class="meta">セブン-イレブン・記事 2026年11月29日</div>
+<div class="t">ななチキ</div>
+<div class="w">86g<span class="meta">・100円あたり34.3g</span></div></a>
+<a class="item" href="/items/216430/">
+<div class="meta">セブン-イレブン・記事 2026年11月29日</div>
+<div class="t">アメリカンドッグ</div>
+<div class="w">105g<span class="meta">・100円あたり70.0g</span></div></a>
+<a class="item" href="/items/216394/">
+<div class="meta">セブン-イレブン・記事 2026年11月29日</div>
+<div class="t">五目春巻</div>
+<div class="w">55g<span class="meta">・100円あたり45.5g</span></div></a>
+<a class="item" href="/items/216379/">
+<div class="meta">セブン-イレブン・記事 2026年11月29日</div>
+<div class="t">若鶏のからあげ</div>
+<div class="w">116g<span class="meta">・100円あたり45.3g</span></div></a>
+<a class="item" href="/items/216366/">
+<div class="meta">吉野家・記事 2026年11月28日</div>
+<div class="t">牛スンドゥブチゲ鍋膳（ご飯大盛）</div>
+<div class="w">819g<span class="meta">・100円あたり87.4g</span></div></a>
+<a class="item" href="/items/214837/">
+<div class="meta">ローソン・記事 2026年11月26日</div>
+<div class="t">盛りすぎ！1日分の野菜ちゃんぽん</div>
+<div class="w">709g<span class="meta">・100円あたり118.4g</span></div></a>
+<a class="item" href="/items/214756/">
+<div class="meta">すき家・記事 2026年11月25日</div>
+<div class="t">食べラー白髪ねぎ牛丼（並盛）</div>
+<div class="w">460g<span class="meta">・100円あたり66.7g</span></div></a>
+<a class="item" href="/items/213229/">
+<div class="meta">松屋・記事 2026年11月24日</div>
+<div class="t">オニオングラタンチーズハンバーグ定食（ライス特盛）</div>
+<div class="w">586g<span class="meta">（部位の合計）・100円あたり59.8g</span></div></a>
+<a class="item" href="/items/213194/">
+<div class="meta">ファミリーマート・記事 2026年11月23日</div>
+<div class="t">味仙本店監修 汁なし台湾ラーメン</div>
+<div class="w">328g<span class="meta">・100円あたり94.3g</span></div></a>
+<a class="item" href="/items/213127/">
+<div class="meta">ローソン・記事 2026年11月22日</div>
+<div class="t">盛りすぎ！塩焼そば</div>
+<div class="w">600g<span class="meta">・100円あたり107.3g</span></div></a>
+<a class="item" href="/items/213014/">
+<div class="meta">かつや・記事 2026年11月20日</div>
+<div class="t">黒の肉盛り丼</div>
+<div class="w">538g<span class="meta">・100円あたり63.1g</span></div></a>
+<a class="item" href="/items/212952/">
+<div class="meta">セブン-イレブン・記事 2026年11月20日</div>
+<div class="t">たまごっちのチーズ肉まん</div>
+<div class="w">93g<span class="meta">・100円あたり46.7g</span></div></a>
+<a class="item" href="/items/212929/">
+<div class="meta">ローソン・記事 2026年11月19日</div>
+<div class="t">盛りすぎ！ツナたまごサンド</div>
+<div class="w">164g<span class="meta">・100円あたり52.7g</span></div></a>
+<a class="item" href="/items/212806/">
+<div class="meta">すき家・記事 2026年11月17日</div>
+<div class="t">ねぎ塩豚タン丼（並盛）</div>
+<div class="w">333g<span class="meta">・100円あたり42.7g</span></div></a>
+<a class="item" href="/items/212705/">
+<div class="meta">セブン-イレブン・記事 2026年11月14日</div>
+<div class="t">CAFE BOX チキンケバブライス</div>
+<div class="w">384g<span class="meta">・100円あたり51.0g</span></div></a>
+<a class="item" href="/items/212585/">
+<div class="meta">マクドナルド・記事 2026年11月12日</div>
+<div class="t">ザクザクジューシーマック</div>
+<div class="w">174g<span class="meta">・100円あたり37.8g</span></div></a>
+<a class="item" href="/items/212572/">
+<div class="meta">吉野家・記事 2026年11月12日</div>
+<div class="t">牛すき鍋膳（ライス大盛）</div>
+<div class="w">747g<span class="meta">・100円あたり83.1g</span></div></a>
+<a class="item" href="/items/212354/">
+<div class="meta">松屋・記事 2026年11月9日</div>
+<div class="t">牛豆腐キムチチゲセット（ライス特盛）</div>
+<div class="w">708g<span class="meta">（部位の合計）・100円あたり90.8g</span></div></a>
+<a class="item" href="/items/212295/">
+<div class="meta">ケンタッキーフライドチキン・記事 2026年11月8日</div>
+<div class="t">てりやきツイスター</div>
+<div class="w">139g<span class="meta">・100円あたり35.6g</span></div></a>
+<a class="item" href="/items/212241/">
+<div class="meta">セブン-イレブン・記事 2026年11月7日</div>
+<div class="t">背脂チャーシューおむすび</div>
+<div class="w">120g<span class="meta">・100円あたり53.3g</span></div></a>
+<a class="item" href="/items/212163/">
+<div class="meta">かつや・記事 2026年11月6日</div>
+<div class="t">あいがけ洋風カツライス</div>
+<div class="w">565g<span class="meta">・100円あたり65.0g</span></div></a>
+<a class="item" href="/items/212103/">
+<div class="meta">セブン-イレブン・記事 2026年11月5日</div>
+<div class="t">栗の炊き込みご飯おむすび</div>
+<div class="w">114g<span class="meta">・100円あたり53.5g</span></div></a>
+<a class="item" href="/items/212046/">
+<div class="meta">ケンタッキーフライドチキン・記事 2026年11月4日</div>
+<div class="t">ケンタライスBOX</div>
+<div class="w">305g<span class="meta">・100円あたり38.6g</span></div></a>
+</div>
+<section class="about"><h2>食べ物の重さポチについて</h2>
+<p>コンビニやチェーン店のメニューの重さを、ブログ「ネタフル」のレビュー記事で実際に量った値（実測）でまとめています。公式の内容量や「麺200g」のような公表値ではなく、記事の筆者がキッチンスケールで量った重さです。</p>
+<p>重さは「中身」の値です。記事に容器・袋・包み紙などの重さが書かれている場合は別の欄に記録し、中身の重さに足したり引いたりしていません。ただし容器込みの重さしか書かれていない記録のうち、容器の重さが分かるもの（記事の値、または同じ容器の値）は、容器込みから容器を引いた中身で比べています（個別ページに明記）。中身が分からない記録は、重い順・100円あたりの比較には入れていません。</p>
+<p>定食のように容器が分かれている商品は、ライスやおかずなどの部位ごとに記録しています。比較に使う重さは、記事に書かれた合計（中身の合計）か、盛り付けた状態で量った値です。記事に合計が無い場合は、部位の中身の重さを足した合計（実際に食べた量）で比べます。ライスの大きさ（並盛・大盛・特盛）で重さが変わるので、サイズと合わせて見てください。一部の部位しか量っていない商品は、比較には入れずに部位の重さだけを載せています。</p>
+<p>価格は記事に書かれた税込の通常価格です。記事が税抜の表記だったものは税込に直し、クーポンの割引額が書かれている場合は割引前の価格に戻しています。割引額の分からない支払額は、100円あたりの比較に使っていません。価格や量は時期・店舗によって変わります。</p>
+<p>当サイトは各チェーン・メーカーとは関係のない非公式サイトです。商品ページの写真は元のレビュー記事（ネタフル）のものです。感想や他の写真は元の記事でご覧ください。</p>
+<p><a href="/about/">詳しく</a></p></section>
+</main>
+<footer>
+重さは<a href="https://netaful.jp/">ネタフル</a>のレビュー記事で実際に量った値（実測）で、公式の内容量ではありません。容器・袋・皿などの重さは記事の表記どおりで、中身の重さには含みません。価格・量は時期や店舗によって変わります。
+当サイトは各チェーン・メーカーとは関係のない非公式サイトです。
+
+｜ <a href="/about/">このサイトについて</a>
+<nav class="sites"><span class="lbl">関連サイト</span>
+<a href="https://conbini.netaful.jp/">コンビニポチ<span class="lbl"> コンビニ新商品アーカイブ</span></a>
+<a href="https://fastfood.netaful.jp/">ファストフードポチ<span class="lbl"> ファストフード限定メニュー</span></a>
+<a href="https://cafe.netaful.jp/">カフェポチ<span class="lbl"> カフェの季節限定メニュー</span></a>
+<a href="https://sushi.netaful.jp/">回転寿司ポチ<span class="lbl"> 回転寿司の期間限定ネタ</span></a>
+<a href="https://cupmen.netaful.jp/">カップ麺ポチ<span class="lbl"> カップ麺の新商品</span></a>
+<a href="https://famires.netaful.jp/">ファミレスポチ<span class="lbl"> ファミレスの期間限定フェア</span></a>
+<a href="https://shinhatsubai.netaful.jp/">新発売ポチ<span class="lbl"> 新商品を発売日でまとめて</span></a>
+<a href="https://campaign.netaful.jp/">キャンペーンポチ<span class="lbl"> チェーンのキャンペーン</span></a>
+<a href="https://100kin.netaful.jp/">100均ポチ<span class="lbl"> ダイソーの新商品</span></a>
+<a href="https://sale.netaful.jp/">セールカレンダーポチ<span class="lbl"> 通販セールとお得な日</span></a>
+<a href="https://book.netaful.jp/">電書ポチ<span class="lbl"> Kindle本セール</span></a>
+<a href="https://kaden.netaful.jp/">家電ポチ<span class="lbl"> ガジェット・家電セール</span></a>
+<a href="https://apple.netaful.jp/">林檎ポチ<span class="lbl"> Apple整備済製品</span></a>
+<a href="https://manga.netaful.jp/">漫画ポチ<span class="lbl"> Webマンガ横断検索</span></a>
+<a href="https://shinkan.netaful.jp/">マンガ新刊ポチ<span class="lbl"> コミック新刊の発売日をまとめて</span></a>
+<a href="https://hotel.netaful.jp/">ホテルポチ<span class="lbl"> 空室ホテルを安い順に検索</span></a>
+<a href="https://onsen.netaful.jp/">温泉宿ポチ<span class="lbl"> 温泉地の空室を、すぐ探す</span></a>
+<a href="https://ritou.netaful.jp/">離島宿ポチ<span class="lbl"> 島の空室を、すぐ探す</span></a>
+<a href="https://michinoeki.netaful.jp/">道の駅ポチ<span class="lbl"> 道の駅の駐車場と設備</span></a>
+<a href="https://news.netaful.jp/">ニュースポチ<span class="lbl"> ブログの新着をまとめて</span></a>
+</nav>
+<nav class="sites"><span class="lbl">ポチシリーズ一覧：</span>
+<a href="https://pochi.netaful.jp/">ポチフル</a>
+</nav>
+</footer>
+
+</body>
+</html>

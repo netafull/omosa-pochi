@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "site": "omosa",
+ "site_name": "食べ物の重さポチ",
+ "site_url": "https://omosa.netaful.jp/",
+ "generated": "2026-12-30T10:49:13+09:00",
+ "items": [
+  {
+   "id": "omosa:220895",
+   "title": "松屋 どっさり牛皿定食（ライス特盛）は何グラム？",
+   "url": "https://omosa.netaful.jp/items/220895/",
+   "date": "2026-12-29",
+   "note": "重さ642g（実測）・100円あたり53.9g",
+   "brand": "松屋",
+   "source": "omosa",
+   "source_name": "食べ物の重さポチ",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-niku-dossari-028.jpg"
+  },
+  {
+   "id": "omosa:220796",
+   "title": "松屋 100%ビーフハンバーグ定食（ライス特盛）は何グラム？",
+   "url": "https://omosa.netaful.jp/items/220796/",
+   "date": "2026-12-28",
+   "note": "重さ665g（実測）・100円あたり52.0g",
+   "brand": "松屋",
+   "source": "omosa",
+   "source_name": "食べ物の重さポチ",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-100-humburg-001.jpg"
+  },
+  {
+   "id": "omosa:220727",
+   "title": "セブン 7Pレーズン蒸しパンは何グラム？",
+   "url": "https://omosa.netaful.jp/items/220727/",
+   "date": "2026-12-27",
+   "note": "重さ189g（実測）・100円あたり93.1g",
+   "brand": "セブン-イレブン",
+   "source": "omosa",
+   "source_name": "食べ物の重さポチ",
+   "image": "https://netaful.jp/wp-content/uploads/2026/12/711-mushipan-005.jpg"
+  }
+ ]
+}

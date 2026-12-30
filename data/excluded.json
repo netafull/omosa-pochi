@@ -1,0 +1,818 @@
+[
+ {
+  "post_id": 219134,
+  "date": "2026-12-14",
+  "url": "https://netaful.jp/amazon-sale/0219134.html",
+  "reason": "食べ物ではない（モバイルバッテリー）"
+ },
+ {
+  "post_id": 216515,
+  "date": "2026-11-30",
+  "url": "https://netaful.jp/iphone-accessories/0216515.html",
+  "reason": "食べ物ではない（イヤホン）"
+ },
+ {
+  "post_id": 213174,
+  "date": "2026-11-23",
+  "url": "https://netaful.jp/fast-food/0213174.html",
+  "reason": "重さの記載なし"
+ },
+ {
+  "post_id": 212772,
+  "date": "2026-11-17",
+  "url": "https://netaful.jp/amazon-sale/0212772.html",
+  "reason": "食べ物ではない（充電器）"
+ },
+ {
+  "post_id": 212620,
+  "date": "2026-11-13",
+  "url": "https://netaful.jp/iphone-accessories/0212620.html",
+  "reason": "食べ物ではない（ヘッドホン）"
+ },
+ {
+  "post_id": 212488,
+  "date": "2026-11-11",
+  "url": "https://netaful.jp/amazon-sale/0212488.html",
+  "reason": "食べ物ではない（ラジオ）"
+ },
+ {
+  "post_id": 212191,
+  "date": "2026-11-06",
+  "url": "https://netaful.jp/amazon-sale/0212191.html",
+  "reason": "食べ物ではない（充電器）"
+ },
+ {
+  "post_id": 211877,
+  "date": "2026-11-01",
+  "url": "https://netaful.jp/amazon-sale/0211877.html",
+  "reason": "食べ物ではない（ロボット掃除機）"
+ },
+ {
+  "post_id": 211608,
+  "date": "2026-10-27",
+  "url": "https://netaful.jp/fast-food/0211608.html",
+  "reason": "重さの記載なし"
+ },
+ {
+  "post_id": 211542,
+  "date": "2026-10-27",
+  "url": "https://netaful.jp/ipad/0211542.html",
+  "reason": "食べ物ではない（iPad）"
+ },
+ {
+  "post_id": 211513,
+  "date": "2026-10-26",
+  "url": "https://netaful.jp/fast-food/0211513.html",
+  "reason": "重さの記載なし"
+ },
+ {
+  "post_id": 210358,
+  "date": "2026-10-05",
+  "url": "https://netaful.jp/macbook/0210358.html",
+  "reason": "食べ物ではない（MacBook Pro）"
+ },
+ {
+  "post_id": 210238,
+  "date": "2026-10-02",
+  "url": "https://netaful.jp/device/0210238.html",
+  "reason": "食べ物ではない（電源タップ）"
+ },
+ {
+  "post_id": 209971,
+  "date": "2026-09-28",
+  "url": "https://netaful.jp/fast-food/0209971.html",
+  "reason": "重さの記載なし"
+ },
+ {
+  "post_id": 204569,
+  "date": "2026-05-22",
+  "url": "https://netaful.jp/seven-eleven/0204569.html",
+  "reason": "容器の重さを量り忘れていて中身が分からない（2026-12-30マサト判断）"
+ },
+ {
+  "post_id": 204290,
+  "date": "2026-05-13",
+  "url": "https://netaful.jp/kindle/0204290.html",
+  "reason": "食べ物ではない（Kindle）"
+ },
+ {
+  "post_id": 204192,
+  "date": "2026-05-10",
+  "url": "https://netaful.jp/seven-eleven/0204192.html",
+  "reason": "袋込みの重さしか分からない（2026-12-30マサト判断）"
+ },
+ {
+  "post_id": 204168,
+  "date": "2026-05-09",
+  "url": "https://netaful.jp/seven-eleven/0204168.html",
+  "reason": "重さを量っていない（本文に明記）"
+ },
+ {
+  "post_id": 202466,
+  "date": "2026-04-24",
+  "url": "https://netaful.jp/diary/0202466.html",
+  "reason": "食べ物ではない（食器）"
+ },
+ {
+  "post_id": 201788,
+  "date": "2026-04-18",
+  "url": "https://netaful.jp/neta-eat/0201788.html",
+  "reason": "新商品発表のニュース記事（160gは公式の値で実測ではない）"
+ },
+ {
+  "post_id": 192406,
+  "date": "2026-03-01",
+  "url": "https://netaful.jp/seven-eleven/0192406.html",
+  "reason": "冷凍炒飯の「重さは150g」は表示の内容量と区別できず、実測と確認できない"
+ },
+ {
+  "post_id": 189593,
+  "date": "2026-01-30",
+  "url": "https://netaful.jp/conbini-meshi/0189593.html",
+  "reason": "容器の重さが分からず中身が分からない（2026-12-30マサト判断）"
+ },
+ {
+  "post_id": 186004,
+  "date": "2025-11-25",
+  "url": "https://netaful.jp/seven-eleven/0186004.html",
+  "reason": "重さの記載なし"
+ },
+ {
+  "post_id": 183922,
+  "date": "2025-10-14",
+  "url": "https://netaful.jp/gadget/0183922.html",
+  "reason": "食べ物ではない（スピーカー）"
+ },
+ {
+  "post_id": 183010,
+  "date": "2025-09-25",
+  "url": "https://netaful.jp/iphone-accessories/0183010.html",
+  "reason": "食べ物ではない（イヤホン）"
+ },
+ {
+  "post_id": 183005,
+  "date": "2025-09-25",
+  "url": "https://netaful.jp/neta-eat/0183005.html",
+  "reason": "食べ物の重さの記載なし（店舗数のニュース）"
+ },
+ {
+  "post_id": 181498,
+  "date": "2025-08-24",
+  "url": "https://netaful.jp/eat/0181498.html",
+  "reason": "チェーン店ではない（容器込みの重さしか分からない。2026-12-30マサト判断）"
+ },
+ {
+  "post_id": 181328,
+  "date": "2025-08-21",
+  "url": "https://netaful.jp/report/0181328.html",
+  "reason": "食べ物ではない（キッチンスケール）"
+ },
+ {
+  "post_id": 180018,
+  "date": "2025-07-27",
+  "url": "https://netaful.jp/iphone-accessories/0180018.html",
+  "reason": "食べ物ではない（モバイルバッテリー）"
+ },
+ {
+  "post_id": 178676,
+  "date": "2025-06-29",
+  "url": "https://netaful.jp/lawson/0178676.html",
+  "reason": "重さの記載なし（本文に数値なし）"
+ },
+ {
+  "post_id": 178267,
+  "date": "2025-06-21",
+  "url": "https://netaful.jp/lawson/0178267.html",
+  "reason": "重さの記載なし（本文に数値なし）"
+ },
+ {
+  "post_id": 178246,
+  "date": "2025-06-20",
+  "url": "https://netaful.jp/lawson/0178246.html",
+  "reason": "重さの記載なし（本文に数値なし）"
+ },
+ {
+  "post_id": 177860,
+  "date": "2025-06-12",
+  "url": "https://netaful.jp/lawson/0177860.html",
+  "reason": "重さの記載なし（本文に数値なし）"
+ },
+ {
+  "post_id": 175377,
+  "date": "2025-04-24",
+  "url": "https://netaful.jp/iphone-accessories/0175377.html",
+  "reason": "食べ物ではない（イヤホン）"
+ },
+ {
+  "post_id": 167110,
+  "date": "2025-02-04",
+  "url": "https://netaful.jp/fast-food/0167110.html",
+  "reason": "重さの記載なし（本文に数値なし）"
+ },
+ {
+  "post_id": 166722,
+  "date": "2025-01-25",
+  "url": "https://netaful.jp/fast-food/0166722.html",
+  "reason": "重さの記載なし（本文に数値なし）"
+ },
+ {
+  "post_id": 166603,
+  "date": "2025-01-23",
+  "url": "https://netaful.jp/fast-food/0166603.html",
+  "reason": "重さの記載なし（本文に数値なし）"
+ },
+ {
+  "post_id": 166156,
+  "date": "2025-01-13",
+  "url": "https://netaful.jp/fast-food/0166156.html",
+  "reason": "過去に量った値の再掲（チキン139g等は148997の記事の値）"
+ },
+ {
+  "post_id": 166089,
+  "date": "2025-01-11",
+  "url": "https://netaful.jp/fast-food/0166089.html",
+  "reason": "松屋のライスの重さの過去記事まとめ（平均値など。個別の記事と重複）"
+ },
+ {
+  "post_id": 165816,
+  "date": "2025-01-06",
+  "url": "https://netaful.jp/fast-food/0165816.html",
+  "reason": "重さの記載なし（本文に数値なし）"
+ },
+ {
+  "post_id": 147903,
+  "date": "2024-03-26",
+  "url": "https://netaful.jp/gadget/0147903.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 146419,
+  "date": "2024-02-27",
+  "url": "https://netaful.jp/iphone-accessories/0146419.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 144850,
+  "date": "2024-02-05",
+  "url": "https://netaful.jp/apple-vision/0144850.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 139334,
+  "date": "2023-10-23",
+  "url": "https://netaful.jp/outdoor/0139334.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 130498,
+  "date": "2023-06-06",
+  "url": "https://netaful.jp/macbook/0130498.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 126841,
+  "date": "2023-03-18",
+  "url": "https://netaful.jp/neta-eat/0126841.html",
+  "reason": "新商品・キャンペーンの告知ニュース（実測なし）"
+ },
+ {
+  "post_id": 122112,
+  "date": "2022-11-11",
+  "url": "https://netaful.jp/iphone-accessories/0122112.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 120229,
+  "date": "2022-09-23",
+  "url": "https://netaful.jp/device/0120229.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 113481,
+  "date": "2022-06-07",
+  "url": "https://netaful.jp/macbook/0113481.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 111060,
+  "date": "2022-03-28",
+  "url": "https://netaful.jp/iphone-accessories/0111060.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 106965,
+  "date": "2021-12-05",
+  "url": "https://netaful.jp/neta-eat/0106965.html",
+  "reason": "キャンペーンの告知ニュース（実測なし。過去記事の値への言及のみ）"
+ },
+ {
+  "post_id": 99862,
+  "date": "2021-05-20",
+  "url": "https://netaful.jp/gadget/099862.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 99680,
+  "date": "2021-05-13",
+  "url": "https://netaful.jp/av/099680.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 97153,
+  "date": "2021-03-17",
+  "url": "https://netaful.jp/pc/097153.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 64334,
+  "date": "2020-12-10",
+  "url": "https://netaful.jp/device/064334.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 63741,
+  "date": "2020-09-13",
+  "url": "https://netaful.jp/neta-eat/063741.html",
+  "reason": "キャンペーンの告知ニュース（実測なし）"
+ },
+ {
+  "post_id": 63527,
+  "date": "2020-08-18",
+  "url": "https://netaful.jp/urawa-gourmet/063527.html",
+  "reason": "店のメニュー表記の麺量（200g/280g）で実測ではない"
+ },
+ {
+  "post_id": 63511,
+  "date": "2020-08-14",
+  "url": "https://netaful.jp/iphone-accessories/063511.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 63378,
+  "date": "2020-07-28",
+  "url": "https://netaful.jp/iphone-accessories/063378.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 63296,
+  "date": "2020-07-15",
+  "url": "https://netaful.jp/iphone-accessories/063296.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 63171,
+  "date": "2020-06-26",
+  "url": "https://netaful.jp/apple-watch/063171.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 63167,
+  "date": "2020-06-25",
+  "url": "https://netaful.jp/amazon/063167.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 63100,
+  "date": "2020-06-15",
+  "url": "https://netaful.jp/unique-product/063100.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 62954,
+  "date": "2020-05-27",
+  "url": "https://netaful.jp/neta-eat/062954.html",
+  "reason": "新商品の告知ニュース（「約180g」は実測と確認できない）"
+ },
+ {
+  "post_id": 62927,
+  "date": "2020-05-22",
+  "url": "https://netaful.jp/gadget/062927.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 62098,
+  "date": "2019-12-19",
+  "url": "https://netaful.jp/coffee/062098.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 61744,
+  "date": "2019-10-30",
+  "url": "https://netaful.jp/eat/061744.html",
+  "reason": "パックご飯の内容量（表示値）と一般論のみ"
+ },
+ {
+  "post_id": 61362,
+  "date": "2019-09-03",
+  "url": "https://netaful.jp/airplane/061362.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 59440,
+  "date": "2018-12-07",
+  "url": "https://netaful.jp/unique-product/059440.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 57608,
+  "date": "2018-04-25",
+  "url": "https://netaful.jp/google/057608.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 57112,
+  "date": "2018-02-19",
+  "url": "https://netaful.jp/iphone-accessories/057112.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 56953,
+  "date": "2018-01-29",
+  "url": "https://netaful.jp/unique-product/056953.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 56784,
+  "date": "2018-01-09",
+  "url": "https://netaful.jp/gadget/056784.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 56418,
+  "date": "2017-11-07",
+  "url": "https://netaful.jp/unique-product/056418.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 55540,
+  "date": "2017-06-21",
+  "url": "https://netaful.jp/unique-product/055540.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 54995,
+  "date": "2017-03-27",
+  "url": "https://netaful.jp/drink/054995.html",
+  "reason": "食べ物の重さではない（ビールサーバー）"
+ },
+ {
+  "post_id": 52861,
+  "date": "2016-04-22",
+  "url": "https://netaful.jp/bike/052861.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 52569,
+  "date": "2016-03-14",
+  "url": "https://netaful.jp/sim-free/052569.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 51621,
+  "date": "2015-10-27",
+  "url": "https://netaful.jp/child/051621.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 51211,
+  "date": "2015-08-27",
+  "url": "https://netaful.jp/sim-free/051211.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 49592,
+  "date": "2015-03-11",
+  "url": "https://netaful.jp/iphone-tips/049592.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 48624,
+  "date": "2014-11-15",
+  "url": "https://netaful.jp/sim-free/048624.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 48364,
+  "date": "2014-10-17",
+  "url": "https://netaful.jp/ipad/048364.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 47364,
+  "date": "2014-06-26",
+  "url": "https://netaful.jp/iphone-accessories/047364.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 47194,
+  "date": "2014-06-14",
+  "url": "https://netaful.jp/scansnap/047194.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 44999,
+  "date": "2013-10-22",
+  "url": "https://netaful.jp/av/044999.html",
+  "reason": "食パンの材料の計量のみで商品の重さではない"
+ },
+ {
+  "post_id": 43267,
+  "date": "2013-04-08",
+  "url": "https://netaful.jp/device/043267.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 42360,
+  "date": "2012-12-19",
+  "url": "https://netaful.jp/gadget/042360.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 41517,
+  "date": "2012-09-26",
+  "url": "https://netaful.jp/eat/041517.html",
+  "reason": "通販セットの届く重さの目安（公式の説明）"
+ },
+ {
+  "post_id": 40679,
+  "date": "2012-06-19",
+  "url": "https://netaful.jp/ipad/040679.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 39311,
+  "date": "2011-12-20",
+  "url": "https://netaful.jp/ipad/039311.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 38754,
+  "date": "2011-10-05",
+  "url": "https://netaful.jp/iphone/038754.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 38215,
+  "date": "2011-07-27",
+  "url": "https://netaful.jp/life/038215.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 37379,
+  "date": "2011-03-28",
+  "url": "https://netaful.jp/gadget/037379.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 36635,
+  "date": "2010-12-28",
+  "url": "https://netaful.jp/iphone/036635.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 36070,
+  "date": "2010-10-21",
+  "url": "https://netaful.jp/macbook/036070.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 35995,
+  "date": "2010-10-14",
+  "url": "https://netaful.jp/apple/035995.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 35665,
+  "date": "2010-09-09",
+  "url": "https://netaful.jp/device/035665.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 35588,
+  "date": "2010-09-02",
+  "url": "https://netaful.jp/apple/035588.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 35434,
+  "date": "2010-08-20",
+  "url": "https://netaful.jp/ipad/035434.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 35327,
+  "date": "2010-08-05",
+  "url": "https://netaful.jp/gadget/035327.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 34283,
+  "date": "2010-04-26",
+  "url": "https://netaful.jp/macbook/034283.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 33537,
+  "date": "2010-02-12",
+  "url": "https://netaful.jp/gadget/033537.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 24722,
+  "date": "2008-03-06",
+  "url": "https://netaful.jp/lens/024722.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 23705,
+  "date": "2008-01-16",
+  "url": "https://netaful.jp/apple/023705.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 23230,
+  "date": "2007-12-21",
+  "url": "https://netaful.jp/eat/023230.html",
+  "reason": "新商品の告知ニュース（270gは公式発表の値）"
+ },
+ {
+  "post_id": 20411,
+  "date": "2007-06-01",
+  "url": "https://netaful.jp/gadget/020411.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 19970,
+  "date": "2007-05-08",
+  "url": "https://netaful.jp/gadget/019970.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 18880,
+  "date": "2007-03-07",
+  "url": "https://netaful.jp/apple/018880.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 17917,
+  "date": "2007-01-10",
+  "url": "https://netaful.jp/apple/017917.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 16952,
+  "date": "2006-11-24",
+  "url": "https://netaful.jp/gadget/016952.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 15875,
+  "date": "2006-10-01",
+  "url": "https://netaful.jp/child/015875.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 15341,
+  "date": "2006-09-05",
+  "url": "https://netaful.jp/life/015341.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 14181,
+  "date": "2006-06-19",
+  "url": "https://netaful.jp/gadget/014181.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 12464,
+  "date": "2006-02-08",
+  "url": "https://netaful.jp/apple/012464.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 12279,
+  "date": "2006-01-27",
+  "url": "https://netaful.jp/mac/012279.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 11251,
+  "date": "2005-11-14",
+  "url": "https://netaful.jp/gadget/011251.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 10422,
+  "date": "2005-09-08",
+  "url": "https://netaful.jp/apple/010422.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 10162,
+  "date": "2005-08-25",
+  "url": "https://netaful.jp/lens/010162.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 9863,
+  "date": "2005-08-01",
+  "url": "https://netaful.jp/gadget/09863.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 9404,
+  "date": "2005-07-07",
+  "url": "https://netaful.jp/lens/09404.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 9322,
+  "date": "2005-07-01",
+  "url": "https://netaful.jp/lens/09322.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 7876,
+  "date": "2005-04-01",
+  "url": "https://netaful.jp/lens/07876.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 6848,
+  "date": "2005-01-12",
+  "url": "https://netaful.jp/apple/06848.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 6847,
+  "date": "2005-01-12",
+  "url": "https://netaful.jp/apple/06847.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 6570,
+  "date": "2004-12-18",
+  "url": "https://netaful.jp/lens/06570.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 5020,
+  "date": "2004-08-09",
+  "url": "https://netaful.jp/lens/05020.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 3573,
+  "date": "2004-05-12",
+  "url": "https://netaful.jp/gadget/03573.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 2914,
+  "date": "2004-03-30",
+  "url": "https://netaful.jp/gadget/02914.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 2752,
+  "date": "2004-03-19",
+  "url": "https://netaful.jp/gadget/02752.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 2608,
+  "date": "2004-03-11",
+  "url": "https://netaful.jp/eat/02608.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 1737,
+  "date": "2004-01-20",
+  "url": "https://netaful.jp/gadget/01737.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 1575,
+  "date": "2004-01-07",
+  "url": "https://netaful.jp/apple/01575.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 280,
+  "date": "2003-08-31",
+  "url": "https://netaful.jp/life/0280.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 109,
+  "date": "2003-07-17",
+  "url": "https://netaful.jp/gadget/0109.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ },
+ {
+  "post_id": 5041,
+  "date": "2003-07-10",
+  "url": "https://netaful.jp/apple/05041.html",
+  "reason": "食べ物ではない（ガジェット・家電等）"
+ }
+]
