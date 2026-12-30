@@ -360,8 +360,7 @@ def page_shell(title: str, description: str, body: str, path: str, extra_head: s
 {body}
 </main>
 <footer>
-重さは<a href="{esc(src)}">{esc(CONFIG["source_name"])}</a>のレビュー記事で実際に量った値（実測）で、公式の内容量ではありません。{esc(CONTAINER_NOTE)}価格・量は時期や店舗によって変わります。
-当サイトは各チェーン・メーカーとは関係のない非公式サイトです。
+重さは<a href="{esc(src)}">{esc(CONFIG["source_name"])}</a>のレビュー記事で実際に量った値で、公式の内容量ではありません。価格や量は時期・店舗によって変わります。各チェーン・メーカーとは関係のない非公式サイトです。
 {disclosure}
 ｜ <a href="/about/">このサイトについて</a>
 {related_html}
@@ -785,8 +784,9 @@ def render_search_page() -> str:
 
 
 def render_about_block() -> str:
-    paras = "\n".join(f"<p>{esc(x)}</p>" for x in CONFIG.get("about") or [])
-    return f'<section class="about"><h2>{esc(CONFIG["site_title"])}について</h2>\n{paras}\n<p><a href="/about/">詳しく</a></p></section>'
+    # トップは短い文だけ。全文(about)は /about/ に出す(2026-12-30 マサトの指摘で短縮)
+    return (f'<section class="about"><h2>{esc(CONFIG["site_title"])}について</h2>\n'
+            f'<p>{esc(CONFIG["about_short"])}<a href="/about/">量り方と比べ方を詳しく</a></p></section>')
 
 
 def render_about_page(items: list[dict]) -> str:
