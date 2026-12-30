@@ -116,7 +116,8 @@ class GenerateTest(unittest.TestCase):
 
     def test_tax_converted_price_shown(self):
         html = self.read("items/216438/index.html")
-        self.assertIn("251円（税込。記事は税抜232円の表記）", html)
+        self.assertIn("価格</th><td>251円</td>", html)
+        self.assertNotIn("記事は税抜", html)
         self.assertIn("100円あたりの重さ</th><td>34.3g", html)
 
     def test_feed_images_are_own_site(self):
