@@ -53,10 +53,16 @@ class GenerateTest(unittest.TestCase):
         self.assertGreater(len(ws), 100)
         self.assertEqual(ws, sorted(ws, reverse=True))
 
-    def test_no_ads_or_ga_when_unset_and_no_rss(self):
+    def test_ads_and_ga_follow_config_and_no_rss(self):
         html = self.read("index.html")
-        self.assertNotIn("adsbygoogle", html)
-        self.assertNotIn("googletagmanager", html)
+        # タグは config.json に値があるときだけ出す
+        config = json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text(encoding="utf-8"))
+        for key, tag in (("adsense_client_id", "adsbygoogle.js"), ("ga_measurement_id", "googletagmanager.com/gtag")):
+            if config[key]:
+                self.assertIn(f"{config[key]}", html)
+                self.assertIn(tag, html)
+            else:
+                self.assertNotIn(tag, html)
         self.assertNotIn("application/rss+xml", html)
         self.assertFalse((self.docs / "rss.xml").exists())
 
